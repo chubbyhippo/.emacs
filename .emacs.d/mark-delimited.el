@@ -26,8 +26,8 @@
 
 (defconst mark-delimited--pairs
   '(;; Paired delimiters: opening character . closing character.
-    (?\( . ?\))
     (?<  . ?>)
+    (?\( . ?\))
     (?\[ . ?\])
     (?\{ . ?\})
 
