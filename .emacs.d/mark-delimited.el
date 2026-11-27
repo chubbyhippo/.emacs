@@ -141,6 +141,8 @@ Use t to mark an entire HTML/XML element in `web-mode'."
 ;; Change these global bindings if they conflict with your configuration.
 (global-set-key (kbd "C-c i") #'mark-delimited-inner)
 (global-set-key (kbd "C-c a") #'mark-delimited-around)
+(global-set-key (kbd "C-c C-i") #'mark-delimited-inner)
+(global-set-key (kbd "C-c C-a") #'mark-delimited-around)
 
 (provide 'mark-delimited)
 ;;; mark-delimited.el ends here
