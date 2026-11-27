@@ -32,10 +32,10 @@
     (?\{ . ?\})
 
     ;; Symmetric delimiters: the same character opens and closes.
-    (?\" . ?\")
     (?'  . ?')
     (?-  . ?-)
     (?/  . ?/)
+    (?\" . ?\")
     (?\? . ?\?)
     (?_  . ?_)
     (?`  . ?`)
