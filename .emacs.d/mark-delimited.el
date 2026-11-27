@@ -35,6 +35,7 @@
     (?\" . ?\")
     (?'  . ?')
     (?-  . ?-)
+    (?/  . ?/)
     (?\? . ?\?)
     (?_  . ?_)
     (?`  . ?`)
@@ -139,6 +140,8 @@ Use t to mark an entire HTML/XML element in `web-mode'."
     (mark-delimited--mark character t)))
 
 ;; Change these global bindings if they conflict with your configuration.
+;; Major modes can override global bindings; for example, Org mode uses
+;; C-c C-a for attachment commands.
 (global-set-key (kbd "C-c i") #'mark-delimited-inner)
 (global-set-key (kbd "C-c a") #'mark-delimited-around)
 (global-set-key (kbd "C-c C-i") #'mark-delimited-inner)
