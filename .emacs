@@ -38,8 +38,9 @@
 
 (use-package expreg
   :ensure t
-  :bind (("C-=" . expreg-expand)
-         ("C--" . expreg-contract)
+  :bind (("C--" . expreg-contract)
+         ("C-=" . expreg-expand)
          (:repeat-map expreg-repeat-map
-                      ("=" . expreg-expand)
-                      ("-" . expreg-contract))))
+                      ("-" . expreg-contract)
+                      ("=" . expreg-expand))))
+
