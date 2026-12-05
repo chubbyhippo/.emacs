@@ -36,6 +36,24 @@
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
 
+(use-package eglot
+  :bind (:map eglot-mode-map
+              ("C-c a" . eglot-code-actions)
+              ("C-c f" . eglot-format)
+              ("C-c e" . eglot-code-action-extract)
+              ("C-c i" . eglot-inlay-hints-mode)
+              ("C-c l" . eglot-events-buffer)
+              ("C-c o" . eglot-code-action-organize-imports)
+              ("C-c q" . eglot-code-action-quickfix)
+              ("C-c r" . eglot-rename)
+              ("C-c s" . eglot-shutdown)
+              ("C-c R" . eglot-reconnect))
+  :hook ((python-mode
+          python-ts-mode
+          typescript-mode
+          typescript-ts-mode)
+         . eglot-ensure))
+
 (use-package expreg
   :ensure t
   :bind (("C--" . expreg-contract)
@@ -43,4 +61,3 @@
          (:repeat-map expreg-repeat-map
                       ("-" . expreg-contract)
                       ("=" . expreg-expand))))
-
