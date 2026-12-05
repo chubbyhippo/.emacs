@@ -8,20 +8,38 @@
  '(context-menu-mode t)
  '(delete-selection-mode t)
  '(display-line-numbers 'relative)
+ '(electric-pair-delete-adjacent-pairs t)
+ '(electric-pair-mode t)
  '(fido-vertical-mode t)
+ '(global-auto-revert-mode t)
+ '(global-auto-revert-non-file-buffers t)
  '(icomplete-in-buffer t)
  '(isearch-lazy-count t)
+ '(mouse-1-double-click-prefer-symbols t)
+ '(package-selected-packages '(expreg))
  '(pixel-scroll-precision-mode t)
+ '(recentf-mode t)
  '(repeat-mode t)
  '(ring-bell-function 'ignore)
+ '(save-place-mode t)
  '(savehist-mode t)
  '(select-active-regions nil)
- '(viper-want-emacs-keys-in-insert t)
- '(viper-want-emacs-keys-in-vi t)
- '(which-key-mode t))
+ '(use-short-answers t)
+ '(which-key-mode t)
+ '(windmove-default-keybindings '([ignore] shift))
+ '(windmove-mode t)
+ '(windmove-swap-states-default-keybindings '([ignore] control shift)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
+
+(use-package expreg
+  :ensure t
+  :bind (("C-=" . expreg-expand)
+         ("C--" . expreg-contract)
+         (:repeat-map expreg-repeat-map
+                      ("=" . expreg-expand)
+                      ("-" . expreg-contract))))
