@@ -17,8 +17,10 @@
  '(global-completion-preview-mode t)
  '(icomplete-in-buffer t)
  '(isearch-lazy-count t)
+ '(major-mode-remap-alist
+   '((java-mode . java-ts-mode) (python-mode . python-ts-mode)))
  '(mouse-1-double-click-prefer-symbols t)
- '(package-selected-packages '(expreg))
+ '(package-selected-packages '(expreg multiple-cursors))
  '(pixel-scroll-precision-mode t)
  '(recentf-mode t)
  '(repeat-mode t)
@@ -27,6 +29,9 @@
  '(savehist-mode t)
  '(select-active-regions nil)
  '(set-mark-command-repeat-pop t)
+ '(speedbar-prefer-window t)
+ '(speedbar-show-unknown-files t)
+ '(speedbar-use-images nil)
  '(use-short-answers t)
  '(which-key-mode t)
  '(windmove-default-keybindings '([ignore] shift))
@@ -41,7 +46,7 @@
 
 (use-package completion-preview
   :bind (:map completion-preview-active-mode-map
-              ("M-i" . completion-preview-complete)
+              ("M-i" . completion-preview-insert-word)
               ("M-n" . completion-preview-next-candidate)
               ("M-p" . completion-preview-prev-candidate)))
 
@@ -57,7 +62,9 @@
               ("C-c r" . eglot-rename)
               ("C-c s" . eglot-shutdown)
               ("C-c R" . eglot-reconnect))
-  :hook ((python-mode
+  :hook ((java-mode
+          java-ts-mode
+          python-mode
           python-ts-mode
           typescript-mode
           typescript-ts-mode)
@@ -70,3 +77,10 @@
          (:repeat-map expreg-repeat-map
                       ("-" . expreg-contract)
                       ("=" . expreg-expand))))
+
+(use-package multiple-cursors
+  :ensure t
+  :bind (("C-S-c C-S-c" . mc/edit-lines)
+         ("C->" . mc/mark-next-like-this)
+         ("C-<" . mc/mark-previous-like-this)
+         ("C-c C-<" . mc/mark-all-like-this)))
