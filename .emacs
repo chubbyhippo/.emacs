@@ -26,6 +26,7 @@
  '(save-place-mode t)
  '(savehist-mode t)
  '(select-active-regions nil)
+ '(set-mark-command-repeat-pop t)
  '(use-short-answers t)
  '(which-key-mode t)
  '(windmove-default-keybindings '([ignore] shift))
