@@ -67,7 +67,6 @@
           c-ts-mode
           go-ts-mode
           java-ts-mode
-          javascript-ts-mode
           python-ts-mode
           rust-ts-mode
           typescript-ts-mode)
