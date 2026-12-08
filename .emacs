@@ -18,7 +18,8 @@
  '(icomplete-in-buffer t)
  '(isearch-lazy-count t)
  '(major-mode-remap-alist
-   '((java-mode . java-ts-mode) (python-mode . python-ts-mode)))
+   '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
+     (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
  '(mouse-1-double-click-prefer-symbols t)
  '(package-selected-packages '(expreg multiple-cursors))
  '(pixel-scroll-precision-mode t)
@@ -62,11 +63,13 @@
               ("C-c r" . eglot-rename)
               ("C-c s" . eglot-shutdown)
               ("C-c R" . eglot-reconnect))
-  :hook ((java-mode
+  :hook ((c++-ts-mode
+          c-ts-mode
+          go-ts-mode
           java-ts-mode
-          python-mode
+          javascript-ts-mode
           python-ts-mode
-          typescript-mode
+          rust-ts-mode
           typescript-ts-mode)
          . eglot-ensure))
 
