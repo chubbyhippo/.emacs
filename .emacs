@@ -53,6 +53,14 @@
               ("M-n" . completion-preview-next-candidate)
               ("M-p" . completion-preview-prev-candidate)))
 
+(use-package minibuffer
+  :bind (:map minibuffer-local-completion-map
+              ("M-n" . minibuffer-next-completion)
+              ("M-p" . minibuffer-previous-completion)
+         :map completion-in-region-mode-map
+              ("M-n" . minibuffer-next-completion)
+              ("M-p" . minibuffer-previous-completion)))
+
 (use-package eglot
   :bind (:map eglot-mode-map
               ("C-c a" . eglot-code-actions)
