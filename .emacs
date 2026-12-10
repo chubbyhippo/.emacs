@@ -4,8 +4,16 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
+ '(backup-directory-alist '(("." . "~/.emacs.d/backups")))
  '(bookmark-save-flag t)
+ '(completion-eager-display t)
+ '(completion-eager-update t)
+ '(completion-ignore-case t t)
+ '(completion-preview-ignore-case t)
  '(completion-preview-minimum-symbol-length 1)
+ '(completion-show-help nil)
+ '(completions-format 'one-column)
+ '(completions-sort 'historical)
  '(context-menu-mode t)
  '(delete-selection-mode t)
  '(display-line-numbers 'relative)
@@ -15,13 +23,12 @@
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
  '(global-so-long-mode t)
- '(isearch-allow-motion t)
  '(isearch-lazy-count t)
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
  '(mouse-1-double-click-prefer-symbols t)
- '(package-selected-packages '(consult expreg multiple-cursors))
+ '(package-selected-packages '(expreg multiple-cursors))
  '(pixel-scroll-precision-mode t)
  '(recentf-mode t)
  '(repeat-mode t)
@@ -33,6 +40,7 @@
  '(speedbar-prefer-window t)
  '(speedbar-show-unknown-files t)
  '(speedbar-use-images nil)
+ '(tab-always-indent 'complete)
  '(use-short-answers t)
  '(which-key-mode t)
  '(windmove-default-keybindings '([ignore] shift))
@@ -50,14 +58,6 @@
               ("M-i" . completion-preview-insert-word)
               ("M-n" . completion-preview-next-candidate)
               ("M-p" . completion-preview-prev-candidate)))
-
-(use-package minibuffer
-  :bind (:map minibuffer-local-completion-map
-              ("M-n" . minibuffer-next-completion)
-              ("M-p" . minibuffer-previous-completion)
-         :map completion-in-region-mode-map
-              ("M-n" . minibuffer-next-completion)
-              ("M-p" . minibuffer-previous-completion)))
 
 (use-package eglot
   :bind (:map eglot-mode-map
@@ -79,6 +79,14 @@
           rust-ts-mode
           typescript-ts-mode)
          . eglot-ensure))
+
+(use-package minibuffer
+  :bind (:map minibuffer-local-completion-map
+              ("C-n" . minibuffer-next-completion)
+              ("C-p" . minibuffer-previous-completion)
+         :map completion-in-region-mode-map
+              ("C-n" . minibuffer-next-completion)
+              ("C-p" . minibuffer-previous-completion)))
 
 (use-package expreg
   :ensure t
