@@ -16,7 +16,6 @@
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
  '(global-so-long-mode t)
- '(icomplete-in-buffer t)
  '(isearch-allow-motion t)
  '(isearch-lazy-count t)
  '(major-mode-remap-alist
