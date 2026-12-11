@@ -24,6 +24,7 @@
  '(display-time-day-and-date t)
  '(electric-pair-delete-adjacent-pairs t)
  '(electric-pair-mode t)
+ '(flymake-show-diagnostics-at-end-of-line t)
  '(global-auto-revert-mode t)
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
@@ -89,6 +90,11 @@
           rust-ts-mode
           typescript-ts-mode)
          . eglot-ensure))
+
+(use-package flymake
+  :bind (:map flymake-mode-map
+              ("M-n" . flymake-goto-next-error)
+              ("M-p" . flymake-goto-prev-error)))
 
 (use-package minibuffer
   :bind (:map minibuffer-local-completion-map
