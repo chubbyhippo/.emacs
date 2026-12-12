@@ -64,6 +64,13 @@
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
 
+(use-package bookmark
+  :ensure nil
+  :bind (("C-c b m" . bookmark-set)
+         ("C-c b j" . bookmark-jump)
+         ("C-c b l" . list-bookmarks)
+         ("C-c b d" . bookmark-delete)))
+
 (use-package completion-preview
   :bind (:map completion-preview-active-mode-map
               ("M-i" . completion-preview-insert-word)
