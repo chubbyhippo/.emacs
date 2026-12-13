@@ -22,6 +22,8 @@
  '(delete-selection-mode t)
  '(display-line-numbers 'relative)
  '(display-time-day-and-date t)
+ '(ediff-split-window-function 'split-window-horizontally)
+ '(ediff-window-setup-function 'ediff-setup-windows-plain)
  '(electric-pair-delete-adjacent-pairs t)
  '(electric-pair-mode t)
  '(flymake-show-diagnostics-at-end-of-line t)
@@ -115,13 +117,14 @@
   :ensure t
   :bind (("C--" . expreg-contract)
          ("C-=" . expreg-expand)
-         (:repeat-map expreg-repeat-map
+         (:repeat-map expreg-repeat-ma p
                       ("-" . expreg-contract)
                       ("=" . expreg-expand))))
 
 (use-package multiple-cursors
   :ensure t
-  :bind (("C-S-c C-S-c" . mc/edit-lines)
-         ("C->" . mc/mark-next-like-this)
-         ("C-<" . mc/mark-previous-like-this)
-         ("C-c C-<" . mc/mark-all-like-this)))
+  :bind (("C-S-c C-S-c"   . mc/edit-lines)
+         ("C->"           . mc/mark-next-like-this)
+         ("C-<"           . mc/mark-previous-like-this)
+         ("C-c C-<"       . mc/mark-all-like-this)
+         ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
