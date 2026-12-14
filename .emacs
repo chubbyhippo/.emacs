@@ -117,7 +117,7 @@
   :ensure t
   :bind (("C--" . expreg-contract)
          ("C-=" . expreg-expand)
-         (:repeat-map expreg-repeat-ma p
+         (:repeat-map expreg-repeat-map
                       ("-" . expreg-contract)
                       ("=" . expreg-expand))))
 
