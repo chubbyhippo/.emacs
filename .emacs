@@ -25,7 +25,7 @@
  '(completions-sort 'historical)
  '(context-menu-mode t)
  '(delete-selection-mode t)
- '(display-line-numbers 'relative)
+ '(display-line-numbers t)
  '(display-time-day-and-date t)
  '(ediff-split-window-function 'split-window-horizontally)
  '(ediff-window-setup-function 'ediff-setup-windows-plain)
