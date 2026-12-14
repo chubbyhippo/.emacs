@@ -108,7 +108,8 @@
 (use-package flymake
   :bind (:map flymake-mode-map
               ("M-n" . flymake-goto-next-error)
-              ("M-p" . flymake-goto-prev-error)))
+              ("M-p" . flymake-goto-prev-error))
+  :hook (emacs-lisp-mode . flymake-mode))
 
 (use-package minibuffer
   :bind (:map minibuffer-local-completion-map
