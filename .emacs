@@ -1,4 +1,9 @@
-;;; -*- lexical-binding: t -*-
+;;; .emacs --- My Emacs configuration -*- lexical-binding: t -*-
+
+;;; Commentary:
+;; My .emacs configuration
+
+;;; Code:
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -128,3 +133,5 @@
          ("C-<"           . mc/mark-previous-like-this)
          ("C-c C-<"       . mc/mark-all-like-this)
          ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
+
+;;; .emacs ends here
