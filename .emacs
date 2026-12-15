@@ -86,6 +86,8 @@
 
 (global-set-key (kbd "M-N") #'move-line-down)
 (global-set-key (kbd "M-P") #'move-line-up)
+(global-set-key (kbd "M-S-<down>") #'move-line-down)
+(global-set-key (kbd "M-S-<up>") #'move-line-up)
 
 (use-package bookmark
   :ensure nil
