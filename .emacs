@@ -120,6 +120,7 @@
           java-ts-mode
           python-ts-mode
           rust-ts-mode
+	  tsx-ts-mode
           typescript-ts-mode)
          . eglot-ensure))
 
