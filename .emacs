@@ -71,6 +71,22 @@
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
 
+(defun move-line-up ()
+  "Move the current line up by one line."
+  (interactive)
+  (transpose-lines 1)
+  (forward-line -2))
+
+(defun move-line-down ()
+  "Move the current line down by one line."
+  (interactive)
+  (forward-line 1)
+  (transpose-lines 1)
+  (forward-line -1))
+
+(global-set-key (kbd "M-N") #'move-line-down)
+(global-set-key (kbd "M-P") #'move-line-up)
+
 (use-package bookmark
   :ensure nil
   :bind (("C-c b m" . bookmark-set)
@@ -134,5 +150,6 @@
          ("C-<"           . mc/mark-previous-like-this)
          ("C-c C-<"       . mc/mark-all-like-this)
          ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
+
 
 ;;; .emacs ends here
