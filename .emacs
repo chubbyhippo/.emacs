@@ -36,6 +36,8 @@
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
  '(global-so-long-mode t)
+ '(isearch-allow-motion t)
+ '(isearch-allow-scroll 'unlimited)
  '(isearch-lazy-count t)
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
