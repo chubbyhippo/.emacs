@@ -153,5 +153,4 @@
          ("C-c C-<"       . mc/mark-all-like-this)
          ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
 
-
 ;;; .emacs ends here
