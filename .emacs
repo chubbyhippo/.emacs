@@ -31,7 +31,6 @@
  '(ediff-window-setup-function 'ediff-setup-windows-plain)
  '(electric-pair-delete-adjacent-pairs t)
  '(electric-pair-mode t)
- '(flymake-show-diagnostics-at-end-of-line t)
  '(global-auto-revert-mode t)
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
