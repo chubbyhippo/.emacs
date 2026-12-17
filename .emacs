@@ -149,16 +149,8 @@
   :bind (:map minibuffer-local-completion-map
               ("C-n" . minibuffer-next-completion)
               ("C-p" . minibuffer-previous-completion)
-         :map completion-in-region-mode-map
+              :map completion-in-region-mode-map
               ("C-n" . minibuffer-next-completion)
               ("C-p" . minibuffer-previous-completion)))
-
-(use-package multiple-cursors
-  :ensure t
-  :bind (("C-S-c C-S-c"   . mc/edit-lines)
-         ("C->"           . mc/mark-next-like-this)
-         ("C-<"           . mc/mark-previous-like-this)
-         ("C-c C-<"       . mc/mark-all-like-this)
-         ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
 
 ;;; .emacs ends here
