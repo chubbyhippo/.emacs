@@ -75,7 +75,16 @@
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
 
+;;; Duplicate line mappings.
 (global-set-key (kbd "C-,") #'duplicate-dwim)
+(global-set-key (kbd "C-c d") #'duplicate-dwim)
+(global-set-key (kbd "C-c C-d") #'duplicate-dwim)
+
+(defvar-keymap my-duplicate-repeat-map
+  :repeat t
+  :repeat t
+  "d"   #'duplicate-dwim
+  "C-d" #'duplicate-dwim)
 
 (defun move-line-up ()
   "Move the current line up by one line."
