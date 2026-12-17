@@ -4,6 +4,7 @@
 ;; My .emacs configuration
 
 ;;; Code:
+
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -76,15 +77,15 @@
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
 
 ;;; Duplicate line mappings.
+
 (global-set-key (kbd "C-,") #'duplicate-dwim)
-(global-set-key (kbd "C-c d") #'duplicate-dwim)
-(global-set-key (kbd "C-c C-d") #'duplicate-dwim)
+(global-set-key (kbd "C-c ,") #'duplicate-dwim)
+(global-set-key (kbd "C-c C-,") #'duplicate-dwim)
 
 (defvar-keymap my-duplicate-repeat-map
   :repeat t
-  :repeat t
-  "d"   #'duplicate-dwim
-  "C-d" #'duplicate-dwim)
+  ","   #'duplicate-dwim
+  "C-," #'duplicate-dwim)
 
 (defun move-line-up ()
   "Move the current line up by one line."
@@ -151,14 +152,6 @@
          :map completion-in-region-mode-map
               ("C-n" . minibuffer-next-completion)
               ("C-p" . minibuffer-previous-completion)))
-
-(use-package expreg
-  :ensure t
-  :bind (("C--" . expreg-contract)
-         ("C-=" . expreg-expand)
-         (:repeat-map expreg-repeat-map
-                      ("-" . expreg-contract)
-                      ("=" . expreg-expand))))
 
 (use-package multiple-cursors
   :ensure t
