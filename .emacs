@@ -47,7 +47,6 @@
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
  '(menu-bar-mode t)
  '(mouse-1-double-click-prefer-symbols t)
- '(package-selected-packages '(expreg multiple-cursors))
  '(pixel-scroll-precision-mode t)
  '(read-buffer-completion-ignore-case t)
  '(read-file-name-completion-ignore-case t)
