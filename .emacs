@@ -27,10 +27,13 @@
  '(delete-selection-mode t)
  '(display-line-numbers t)
  '(display-time-day-and-date t)
+ '(duplicate-line-final-position -1)
+ '(duplicate-region-final-position -1)
  '(ediff-split-window-function 'split-window-horizontally)
  '(ediff-window-setup-function 'ediff-setup-windows-plain)
  '(electric-pair-delete-adjacent-pairs t)
  '(electric-pair-mode t)
+ '(flymake-show-diagnostics-at-end-of-line t)
  '(global-auto-revert-mode t)
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
@@ -71,6 +74,8 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
+
+(global-set-key (kbd "C-,") #'duplicate-dwim)
 
 (defun move-line-up ()
   "Move the current line up by one line."
