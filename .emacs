@@ -10,7 +10,9 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
+ '(backup-by-copying t)
  '(backup-directory-alist '(("." . "~/.emacs.d/backups")))
+ '(before-save-hook '((lambda nil (setq buffer-backed-up nil))))
  '(bookmark-save-flag t)
  '(column-number-mode t)
  '(completion-eager-display t)
@@ -25,8 +27,10 @@
  '(completions-max-height 8)
  '(completions-sort 'historical)
  '(context-menu-mode t)
+ '(delete-old-versions t)
  '(delete-selection-mode t)
- '(display-line-numbers t)
+ '(dired-kept-versions 100)
+ '(display-line-numbers 'visual)
  '(display-time-day-and-date t)
  '(duplicate-line-final-position -1)
  '(duplicate-region-final-position -1)
@@ -42,6 +46,8 @@
  '(isearch-allow-motion t)
  '(isearch-allow-scroll 'unlimited)
  '(isearch-lazy-count t)
+ '(kept-new-versions 100)
+ '(kept-old-versions 100)
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
@@ -64,6 +70,8 @@
  '(tab-always-indent 'complete)
  '(tool-bar-mode nil)
  '(use-short-answers t)
+ '(vc-make-backup-files t)
+ '(version-control t)
  '(which-key-mode t)
  '(windmove-default-keybindings '([ignore] shift))
  '(windmove-mode t)
