@@ -121,9 +121,8 @@
 
 (use-package completion-preview
   :bind (:map completion-preview-active-mode-map
-              ("M-i" . completion-preview-insert-word)
-              ("M-n" . completion-preview-next-candidate)
-              ("M-p" . completion-preview-prev-candidate)))
+              ("C-n" . completion-preview-next-candidate)
+              ("C-p" . completion-preview-prev-candidate)))
 
 (use-package eglot
   :bind (:map eglot-mode-map
