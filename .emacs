@@ -39,6 +39,7 @@
  '(electric-pair-delete-adjacent-pairs t)
  '(electric-pair-mode t)
  '(flymake-show-diagnostics-at-end-of-line t)
+ '(font-use-system-font t)
  '(global-auto-revert-mode t)
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
@@ -51,7 +52,6 @@
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
- '(menu-bar-mode t)
  '(mouse-1-double-click-prefer-symbols t)
  '(pixel-scroll-precision-mode t)
  '(read-buffer-completion-ignore-case t)
@@ -81,9 +81,7 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
- '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 150 :width normal :foundry "JB" :family "JetBrainsMonoNL Nerd Font")))))
-
-;;; Duplicate line mappings.
+ '(default ((t (:inherit nil :extend nil :stipple nil :background "white" :foreground "black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight regular :height 180 :width normal :foundry "GNU " :family "Unifont")))))
 
 (global-set-key (kbd "C-,") #'duplicate-dwim)
 (global-set-key (kbd "C-c ,") #'duplicate-dwim)
