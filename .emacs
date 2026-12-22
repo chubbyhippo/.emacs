@@ -44,6 +44,7 @@
  '(global-auto-revert-non-file-buffers t)
  '(global-completion-preview-mode t)
  '(global-so-long-mode t)
+ '(global-xref-mouse-mode t)
  '(isearch-allow-motion t)
  '(isearch-allow-scroll 'unlimited)
  '(isearch-lazy-count t)
@@ -75,7 +76,8 @@
  '(which-key-mode t)
  '(windmove-default-keybindings '([ignore] shift))
  '(windmove-mode t)
- '(windmove-swap-states-default-keybindings '([ignore] control shift)))
+ '(windmove-swap-states-default-keybindings '([ignore] control shift))
+ '(xterm-mouse-mode t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
