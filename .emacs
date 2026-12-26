@@ -28,6 +28,7 @@
  '(completions-sort 'historical)
  '(context-menu-mode t)
  '(custom-enabled-themes nil)
+ '(default-frame-alist '((font . "Iosevka")))
  '(delete-old-versions t)
  '(delete-selection-mode t)
  '(dired-kept-versions 100)
@@ -51,6 +52,7 @@
  '(isearch-lazy-count t)
  '(kept-new-versions 100)
  '(kept-old-versions 100)
+ '(line-spacing 0.2)
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
@@ -61,6 +63,7 @@
  '(recentf-mode t)
  '(repeat-mode t)
  '(ring-bell-function 'ignore)
+ '(save-interprogram-paste-before-kill t)
  '(save-place-mode t)
  '(savehist-mode t)
  '(scroll-bar-mode nil)
