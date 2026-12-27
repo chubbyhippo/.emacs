@@ -28,7 +28,6 @@
  '(completions-sort 'historical)
  '(context-menu-mode t)
  '(custom-enabled-themes nil)
- '(default-frame-alist '((font . "Iosevka")))
  '(delete-old-versions t)
  '(delete-selection-mode t)
  '(dired-kept-versions 100)
@@ -52,7 +51,6 @@
  '(isearch-lazy-count t)
  '(kept-new-versions 100)
  '(kept-old-versions 100)
- '(line-spacing 0.2)
  '(major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
@@ -84,6 +82,12 @@
  '(windmove-mode t)
  '(windmove-swap-states-default-keybindings '([ignore] control shift))
  '(xterm-mouse-mode t))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(default ((t (:family "JetBrains Mono")))))
 
 (global-set-key (kbd "C-,") #'duplicate-dwim)
 (global-set-key (kbd "C-c ,") #'duplicate-dwim)
