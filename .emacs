@@ -46,6 +46,7 @@
  '(global-completion-preview-mode t)
  '(global-so-long-mode t)
  '(global-xref-mouse-mode t)
+ '(inhibit-startup-screen t)
  '(isearch-allow-motion t)
  '(isearch-allow-scroll 'unlimited)
  '(isearch-lazy-count t)
