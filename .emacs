@@ -31,7 +31,7 @@
  '(delete-old-versions t)
  '(delete-selection-mode t)
  '(dired-kept-versions 100)
- '(display-line-numbers 'visual)
+ '(display-line-numbers t)
  '(display-time-day-and-date t)
  '(duplicate-line-final-position -1)
  '(duplicate-region-final-position -1)
@@ -162,5 +162,9 @@
               :map completion-in-region-mode-map
               ("C-n" . minibuffer-next-completion)
               ("C-p" . minibuffer-previous-completion)))
+
+(use-package nov
+  :ensure t
+  :mode ("\\.epub\\'" . nov-mode))
 
 ;;; .emacs ends here
