@@ -118,7 +118,6 @@
 (global-set-key (kbd "M-S-<up>") #'move-line-up)
 
 (use-package bookmark
-  :ensure nil
   :bind (("C-c b m" . bookmark-set)
          ("C-c b j" . bookmark-jump)
          ("C-c b l" . list-bookmarks)
