@@ -56,6 +56,7 @@
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode)))
  '(mouse-1-double-click-prefer-symbols t)
+ '(package-selected-packages '(emureader expreg multiple-cursors nov tablist))
  '(pixel-scroll-precision-mode t)
  '(read-buffer-completion-ignore-case t)
  '(read-file-name-completion-ignore-case t)
@@ -162,22 +163,5 @@
               :map completion-in-region-mode-map
               ("C-n" . minibuffer-next-completion)
               ("C-p" . minibuffer-previous-completion)))
-
-(use-package expreg
-  :ensure t
-  :bind (("C-=" . expreg-expand)
-         ("C--" . expreg-contract)))
-
-(use-package multiple-cursors
-  :ensure t
-  :bind (("C-S-c C-S-c"   . mc/edit-lines)
-         ("C->"           . mc/mark-next-like-this)
-         ("C-<"           . mc/mark-previous-like-this)
-         ("C-c C-<"       . mc/mark-all-like-this)
-         ("C-S-<mouse-1>" . mc/add-cursor-on-click)))
-
-(use-package nov
-  :ensure t
-  :mode ("\\.epub\\'" . nov-mode))
 
 ;;; .emacs ends here
